@@ -1,0 +1,17 @@
+# Core dependencies
+ultralytics>=8.3.0      # YOLO11 support
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# GPU support
+torch>=2.1.0
+torchvision>=0.16.0
+
+# OCR
+easyocr>=1.7.0
+
+# Visualization & tracking utilities
+supervision>=0.25.0
+
+# Optional: for faster video processing
+av>=10.0.0

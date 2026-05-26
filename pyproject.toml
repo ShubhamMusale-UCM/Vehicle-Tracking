@@ -1,0 +1,33 @@
+[project]
+name = "vehicle-tracker"
+version = "0.1.0"
+description = "Real-time vehicle detection and tracking"
+requires-python = ">=3.9"
+dependencies = [
+    "ultralytics>=8.3.0",
+    "opencv-contrib-python>=4.8.0",
+    "numpy>=1.24.0",
+    "torch>=2.1.0",
+    "torchvision>=0.16.0",
+    "easyocr>=1.7.0",
+    "supervision>=0.25.0",
+    "lapx>=0.9.4",
+    "pandas>=2.3.3",
+    "paddleocr>=2.10.0",
+]
+
+[tool.uv]
+package = false
+
+[[tool.uv.index]]
+name = "pytorch-cu121"
+url = "https://download.pytorch.org/whl/cu121"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu121" }
+torchvision = { index = "pytorch-cu121" }
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

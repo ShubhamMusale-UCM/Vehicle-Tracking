@@ -1,0 +1,96 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+.env.local
+*.penv
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.flv
+*.wmv
+*.webm
+
+# Large model files (PyTorch)
+*.pt
+*.pth
+*.pkl
+*.pickle
+
+# Generated data and runtime files
+*.csv
+*.json
+results.json
+analytics_report.json
+counts_summary.json
+vehicle_counts.json
+insights_*.json
+session_report.json
+plate_detections.csv
+traffic_log.csv
+vehicle_events.csv
+captured_vehicles.csv
+hourly_*.csv
+peak_times_summary.txt
+vehicle_classification_summary.txt
+*.html
+quotation.html
+insights_summary.html
+
+# Generated output folders
+TRASH/
+results/
+runs/
+test/
+testing/
+valid/
+train/
+bd/
+"om bd"/
+
+# Module folders (non-core)
+PARKING/
+vehicle_data/
+vehicle_data_v13/
+dashboard_data/
+
+# Large binary files
+*.pdf
+scaler_*.pkl
+
+# Node dependencies (dashboard)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Dataset files
+README.dataset.txt
+README.roboflow.txt
+data.yaml
+get-pip.py
+
+# Build and dependency files
+uv.lock
+*.toml.bak
+
+# OS files
+Thumbs.db
+*.log
